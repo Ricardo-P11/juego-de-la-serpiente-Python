@@ -1,1 +1,1 @@
-Diagramas UML y Arquitectura de tres capas
+Diagramas UML, Arquitectura de tres capas y diagramas de funcionalidades RAPTOR
